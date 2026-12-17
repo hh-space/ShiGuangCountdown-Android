@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">拾光倒数</string>
+    <string name="widget_name">拾光倒数卡片</string>
+    <string name="widget_desc">在手机桌面实时显示你的倒数日或纪念日</string>
+</resources>
